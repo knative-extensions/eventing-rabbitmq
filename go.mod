@@ -21,9 +21,9 @@ require (
 	k8s.io/code-generator v0.36.5
 	k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9ee9ad
 	knative.dev/eventing v0.51.0
-	knative.dev/hack v0.0.0-20261023132104-4a15c76c8f70
-	knative.dev/pkg v0.0.0-20261026113028-cfa0ac991c5a
-	knative.dev/reconciler-test v0.0.0-20261026141430-d915e180051b
+	knative.dev/hack v0.0.0-20261120143359-198a0ce7d4fb
+	knative.dev/pkg v0.0.0-20261129230913-f1f4677f8d47
+	knative.dev/reconciler-test v0.0.0-20261129231413-1ecb6bb3ae50
 	sigs.k8s.io/controller-runtime v0.23.3
 )
 
