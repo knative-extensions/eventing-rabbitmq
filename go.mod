@@ -14,16 +14,16 @@ require (
 	github.com/rabbitmq/messaging-topology-operator v1.19.1
 	go.opencensus.io v0.24.0 // indirect
 	go.uber.org/zap v1.28.0
-	k8s.io/api v0.36.6
-	k8s.io/apiextensions-apiserver v0.36.6
-	k8s.io/apimachinery v0.36.6
-	k8s.io/client-go v0.36.6
-	k8s.io/code-generator v0.36.6
+	k8s.io/api v0.36.7
+	k8s.io/apiextensions-apiserver v0.36.7
+	k8s.io/apimachinery v0.36.7
+	k8s.io/client-go v0.36.7
+	k8s.io/code-generator v0.36.7
 	k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9ee9ad
-	knative.dev/eventing v0.51.1-0.20261127143708-70387156b345
+	knative.dev/eventing v0.51.1-0.20261130024113-5e5475c34927
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
-	knative.dev/pkg v0.0.0-20261128164606-138f16908f04
-	knative.dev/reconciler-test v0.0.0-20261127133312-7945b96ca3aa
+	knative.dev/pkg v0.0.0-20261130212613-b55b570322fe
+	knative.dev/reconciler-test v0.0.0-20261203004814-0cda05aa29aa
 	sigs.k8s.io/controller-runtime v0.23.3
 )
 
@@ -133,7 +133,7 @@ require (
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
-	k8s.io/apiserver v0.36.6 // indirect
+	k8s.io/apiserver v0.36.7 // indirect
 	k8s.io/gengo/v2 v2.0.0-20250922181213-ec3ebc5fd46b // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	sigs.k8s.io/gateway-api v1.5.0 // indirect
