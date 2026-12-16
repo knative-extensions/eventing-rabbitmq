@@ -68,13 +68,10 @@ You can install a nightly version:
 kubectl apply -f https://storage.googleapis.com/knative-nightly/eventing-rabbitmq/latest/rabbitmq-source.yaml
 ```
 
-Or if you want to run the latest version from this repo, you can use [`ko`](https://github.com/google/ko) to install it.
+Or if you want to run the latest version from this repo, you can use [`ko`](https://ko.build) to install it.
 
-- Install the `ko` CLI for building and deploying purposes.
-
-  ```shell script
-  go install github.com/google/ko@latest
-  ```
+- Install a prebuilt release of the `ko` CLI for building and deploying purposes,
+  following the [installation instructions](https://ko.build/install/).
 
 - Configure container registry, such as a Docker Hub account, is required.
 
